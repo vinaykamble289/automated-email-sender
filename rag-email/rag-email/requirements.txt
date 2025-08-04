@@ -1,0 +1,6 @@
+Flask
+langchain
+langchain-google-genai
+google-generativeai
+APScheduler
+python-dateutil

@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "age": 30,
+    "phone": "+1234567890",
+    "interests": "Technology, Reading, Travel",
+    "job": "Software Engineer",
+    "createdAt": "2025-07-13T10:16:30.183Z"
+  },
+  {
+    "_id": "2",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "age": 25,
+    "phone": "+0987654321",
+    "interests": "Music, Cooking, Photography",
+    "job": "Designer",
+    "createdAt": "2025-07-13T10:16:30.186Z"
+  },
+  {
+    "name": "Jade",
+    "email": "wilsonjade231@gmai.com",
+    "createdAt": "2025-07-13T10:26:58.187Z",
+    "_id": "3"
+  },
+  {
+    "name": "Shrirang",
+    "email": "shrirangkulkarni13@gmail.com",
+    "interests": "hunting",
+    "createdAt": "2025-07-13T10:28:23.870Z",
+    "_id": "4"
+  },
+  {
+    "name": "Sk",
+    "email": "sk@gmail.com",
+    "age": 21,
+    "interests": "coding",
+    "phone": "1234567890",
+    "createdAt": "2025-07-13T10:30:40.066Z",
+    "_id": "5"
+  }
+]
